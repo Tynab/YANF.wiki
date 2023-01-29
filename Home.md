@@ -138,3 +138,14 @@
 ## OTHER
 
 ### PASSWORD
+- Properties
+    - SaltSize: int
+    - KeySize: int
+    - Iterations: int
+    - SegmentDelimiter: char
+    - Algorithm: Algorithm
+- Methods
+    - Hash: hash password
+    - Verify: verify password
+    - IsValidPasswordStandard: check if password is valid (standard)
+    - IsValidPassword: check if password is valid (optional)
